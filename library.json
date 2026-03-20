@@ -1,0 +1,45 @@
+{
+    "name": "LwMEM",
+    "version": "2.2.4",
+    "description": "Lightweight dynamic memory manager optimized for embedded systems",
+    "keywords": "lwstring, memory, dynamic, heap, malloc, calloc, realloc, free, lightweight, manager, embedded, stm32, win32",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/achengli/lwstring.git"
+    },
+    "authors": [
+        {
+            "name": "Yassin Achengli Benmouais",
+            "email": "yassin_achengli@hotmail.com",
+            "url": "yassinachengli.com"
+        }
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/achengli/lwstring",
+    "dependencies": {
+        "LwMEM": {
+            "repository": {
+                "type": "git",
+                "url": "https://github.com/MaJerle/lwmem.git"
+            }
+        }
+    },
+    "frameworks": "*",
+    "platforms": "*",
+    "export": {
+        "exclude": [
+            ".github",
+            "dev",
+            "docs",
+            "**/.vs",
+            "**/Debug",
+            "build",
+            "**/build"
+        ]
+    },
+    "build": {
+        "includeDir": "lwstring/src/include",
+        "srcDir": ".",
+        "srcFilter": "+<lwstring>"
+    }
+}
