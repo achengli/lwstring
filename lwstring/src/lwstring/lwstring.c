@@ -31,7 +31,6 @@
  * Author:          Yassin Achengli Benmouais <yassin_achengli@hotmail.com>
  * Version:         v0.0.1
  */
-#include "lwstring/lwstring.h"
 #include "lwmem/lwmem.h"
 
 #include <string.h>

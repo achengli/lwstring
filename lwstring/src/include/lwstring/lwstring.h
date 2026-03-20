@@ -34,6 +34,19 @@
 #ifndef LWSTRING_H
 #define LWSTRING_H
 
+/**
+ * \brief           Enable or disable malloc native, if malloc is not
+ *                  native, lwmem_malloc will be used.
+ */
+#define LWSTRING_NATIVE_MALLOC 0
+
+#if LWSTRING_NATIVE_MALLOC == 1
+#include <stdlib.h>
+#define lwmem_malloc malloc
+#else
+#include <lwmem/lwmem.h>
+#endif
+
 char *lwstring_trim (char *string);
 char *lwstring_trim_left (char *string);
 char *lwstring_trim_right (char *string);
