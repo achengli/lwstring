@@ -1,0 +1,6 @@
+CompileFlags:
+  Add: [
+    "-I/Users/tao_mini/tmp/lwstring/lwstring/src/include",
+    "-I/Users/tao_mini/tmp/lwstring/lwmem/lwmem/src/include",
+    "-I/Users/tao_mini/tmp/lwstring/lwmem/lwmem/src/include/lwmem"
+  ]
